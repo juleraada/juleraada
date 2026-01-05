@@ -1,16 +1,25 @@
-## Hi there 👋
+# Hi, I'm Julian 👋
 
-<!--
-**juleraada/juleraada** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm an aspiring **IT Support & System Administrator** from Valencia, Spain.  
+Currently studying **Higher Vocational Training in Systems Administration (ASIR)** at IES el Grao.
 
-Here are some ideas to get you started:
+💻 **Skills & Technologies**
+- Linux System Administration (Red Hat-based)
+- Windows Server & Active Directory (Basic)
+- Networking: TCP/IP, LAN, WiFi, DNS
+- Virtualization: VirtualBox
+- Technical support & troubleshooting
+- SQL (PostgreSQL) & introductory HTML/CSS
+- English: C1 (Full professional proficiency)
+- Spanish: Native
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🛠 **Projects & Labs**
+- Network Configuration Lab – Linux (Red Hat)
+- Virtual lab environments with Windows and Linux
+- Basic SQL & web development exercises (HTML/CSS)
+
+🌐 **Connect with me**
+[LinkedIn](https://www.linkedin.com/in/julian-eraso-838368335)
+
+📫 **Contact**
+julianeraso@users.noreply.github.com
